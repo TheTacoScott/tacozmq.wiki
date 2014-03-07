@@ -7,7 +7,7 @@ To install TacoNET you will will need to have the following dependencies met:
 * [zeromq 4.0.3](http://zeromq.org) or greater.
  * Must be compiled with libsodium support for curve support.
 
-#### Debian Install
+#### Debian Installation Procedure (probably similar on others)
 Here are the steps I took to get the required packages on debian 7.1 (Wheezy)
 
     wget https://pypi.python.org/packages/source/p/pyzmq/pyzmq-14.0.1.tar.gz
@@ -16,12 +16,12 @@ Here are the steps I took to get the required packages on debian 7.1 (Wheezy)
 
 You will then want to untar/unzip those someplace reasonable. 
 
-##### TacoNET
+##### TacoNET install
 Make yourself a directory for TacoNET to reside in, move into that directory and execute the command below to clone the newest release.
 
     git clone https://github.com/withorwithoutgod/taconet.git .
 
-##### libsodium
+##### libsodium install
 You should install libsodium first. Move yourself into it's untar'd directory and run the following
 
     ./configure  
@@ -29,13 +29,13 @@ You should install libsodium first. Move yourself into it's untar'd directory an
 
 By default it puts it in a reasonable place that other packages will find.
 
-##### zeromq
+##### zeromq install
 If you use something like saltstack, or another application that uses zeromq, you will NOT want to install the newer version of zeromq in the default location. Below are some reasonable locations.
 
     ./configure --prefix=/opt/zmq4.0.3 --with-libsodium=/usr/local/lib/
     make install
 
-##### pyzmq
+##### pyzmq install
 If you have to custom compile pyzmq, chances are you'll have to upgrade your version of cython. This can be accomplished by the command below. A more detailed guide can be found on the [pyzmq wiki](https://github.com/zeromq/pyzmq/wiki/Building-and-Installing-PyZMQ)
 
     pip install --upgrade cython
