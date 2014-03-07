@@ -10,7 +10,6 @@ To install TacoNET you will will need to have the following dependencies met:
 #### Debian Installation Procedure (probably similar on others)
 Here are the steps I took to get the required packages on debian 7.1 (Wheezy)
 
-    wget https://pypi.python.org/packages/source/p/pyzmq/pyzmq-14.0.1.tar.gz
     wget http://download.zeromq.org/zeromq-4.0.3.tar.gz
     wget --no-check-certificate https://download.libsodium.org/libsodium/releases/libsodium-0.4.5.tar.gz
 
