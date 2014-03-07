@@ -49,7 +49,7 @@ You'll then have to move some libraries around so TacoNET can see them, but thin
     cd taconet-directory
     ln -s /where-you-built-pyzmq/pyzmq/build/lib.linux-x86_64-2.7/zmq/
 
-#### Running TacoNET
+## Running TacoNET
 
 You can run TacoNET while in the TacoNET directory with:
 
