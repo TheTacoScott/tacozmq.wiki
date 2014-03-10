@@ -37,6 +37,7 @@ If you use something like saltstack, or another application that uses zeromq, yo
 ##### pyzmq install
 If you have to custom compile pyzmq, chances are you'll have to upgrade your version of cython. This can be accomplished by the command below. A more detailed guide can be found on the [pyzmq wiki](https://github.com/zeromq/pyzmq/wiki/Building-and-Installing-PyZMQ)
 
+    sudo apt-get install python-dev
     pip install --upgrade cython
 
 You'll then want to git clone the newest version of pyzmq to a working directory. Then you should compile it, but I would not recommend using the setup installer if you use something like saltstack, as it uses the pyzmq bindings. The below commands will build pyzmq, but not install it.
