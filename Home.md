@@ -1,6 +1,6 @@
 ## Installation
 ### Linux
-To install TacoNET you will will need to have the following dependencies met:
+To install TacoZMQ you will will need to have the following dependencies met:
 * [Python 2.6.6](http://www.python.org/) or greater.
 * [pyzmq 14.0.1](http://github.com/zeromq/pyzmq) or greater. Must have auth module.
 * [libsodium 0.4.5](http://github.com/jedisct1/libsodium) or greater.
@@ -15,8 +15,8 @@ Here are the steps I took to get the required packages on debian 7.1 (Wheezy)
 
 You will then want to untar/unzip those someplace reasonable. 
 
-##### TacoNET install
-Make yourself a directory for TacoNET to reside in, move into that directory and execute the command below to clone the newest release.
+##### TacoZMQ install
+Make yourself a directory for TacoZMQ to reside in, move into that directory and execute the command below to clone the newest release.
 
     git clone https://github.com/withorwithoutgod/taconet.git .
 
@@ -48,23 +48,23 @@ You'll then want to git clone the newest version of pyzmq to a working directory
 
 You'll then have to move some libraries around so TacoNET can see them, but things like salt can't.
 
-    cd taconet-directory
+    cd tacozmq-directory
     ln -s /where-you-built-pyzmq/pyzmq/build/lib.linux-x86_64-2.7/zmq/
 
-You can run the below command to check the version taconet will see:
+You can run the below command to check the version TacoZMQ will see:
 
     python -c "import zmq; print zmq.pyzmq_version()"
 
-## Running TacoNET
+## Running TacoZMQ 
 
-You can run TacoNET while in the TacoNET directory with:
+You can run TacoZMQ while in the TacoZMQ directory with:
 
-    python taconet.py
+    python tacozmq.py
 
-You can specify extra verbosity or for TacoNET to use a specific settings file like so:
+You can specify extra verbosity or for TacoZMQ to use a specific settings file like so:
 
-    python taconet.py --verbose --config settings1.json
+    python tacozmq.py --verbose --config settings1.json
 
 You can also utilize the help command for some general info on command line arguments:
 
-    python taconet.py --help
+    python tacozmq.py --help
