@@ -6,7 +6,9 @@
 * [libsodium 0.4.5](http://github.com/jedisct1/libsodium) or greater.
 * [zeromq 4.0.3](http://zeromq.org) or greater.
  * Must be compiled with libsodium support for curve support.
-* Your distro equivalent of 'build-essential' package install so you have a good build environment.
+* A good build enviroment, so you'll need your distro's equivalent of the following packages
+ * **build-essential**
+ * **python-dev**
 
 ## Install Procedure 
 You can follow the commands below to get TacoZMQ and all associated dependencies installed and running. This assumes you want TacoZMQ installed in your home directory, you can change the paths around if you want, or move it at the end of this process.
