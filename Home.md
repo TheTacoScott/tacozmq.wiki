@@ -10,14 +10,13 @@ TacoZMQ comes bundled with all dependencies (64bit version only) it needs to run
 ## Simple Install Procedure 
 You can follow the commands below to get TacoZMQ and all associated dependencies installed and running. Make yourself a working directory, move into that directory and execute the commands below to clone the newest release and start it up.
 
-    mkdir ~/workingdir
-    cd ~/workingdir
-    git clone https://github.com/zeromq/pyzmq.git ./pyzmq
-    git clone https://github.com/withorwithoutgod/taconet.git ./tacozmq
-    cd ./pyzmq
+    git clone https://github.com/withorwithoutgod/tacozmq.git ~/tacozmq
+    git clone https://github.com/zeromq/pyzmq.git ~/pyzmq-src
+    cd ~/pyzmq-src
     python setup.py build --zmq=bundled
-    cd ../tacozmq
-    ln -s ../pyzmq/build/lib.linux-`uname -m`-2.7/zmq/
+    cp -r ~/pyzmq/build/lib.linux-`uname -m`-2.7/zmq ~/tacozmq/zmq
+    rm -rf ~/pyzmq-src #optional if you want to clean up this directory
+    cd ~/tacozmq
     python tacozmq.py
 
 ## Custom Installation Procedure
