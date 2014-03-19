@@ -17,7 +17,7 @@ Make yourself a directory for TacoZMQ to reside in, move into that directory and
     git clone https://github.com/withorwithoutgod/taconet.git .
     python tacozmq.py
 
-#### Custom Installation Procedure
+## Custom Installation Procedure
 Here are the steps I took to get the required packages on debian 7.1 (Wheezy)
 
     wget http://download.zeromq.org/zeromq-4.0.3.tar.gz
