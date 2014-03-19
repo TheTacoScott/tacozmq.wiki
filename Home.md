@@ -1,18 +1,14 @@
 ## Installation
 ### Linux Requirements
-To install TacoZMQ you will will need to have the following dependencies met:
+TacoZMQ comes bundled with all dependencies it needs to run, but if you want or need to do things manually here are the dependencies:
 * [Python 2.7](http://www.python.org/) or greater.
 * [pyzmq 14.0.1](http://github.com/zeromq/pyzmq) or greater. Must have auth module.
 * [libsodium 0.4.5](http://github.com/jedisct1/libsodium) or greater.
 * [zeromq 4.0.3](http://zeromq.org) or greater.
  * Must be compiled with libsodium support for curve support.
 
-#### Simple Install Procedure 
-Now that TacoZMQ comes bundled with pyzmq and all dependencies, you can do the following to get TacoZMQ running:
-
-#### TacoZMQ install
-
-Make yourself a directory for TacoZMQ to reside in, move into that directory and execute the command below to clone the newest release.
+## Simple Install Procedure 
+Now that TacoZMQ comes bundled with pyzmq and all dependencies, you can follow the commands below to get TacoZMQ installed and running. Make yourself a directory for TacoZMQ to reside in, move into that directory and execute the commands below to clone the newest release and start it up.
 
     git clone https://github.com/withorwithoutgod/taconet.git .
     python tacozmq.py
