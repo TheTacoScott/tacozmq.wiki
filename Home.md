@@ -1,6 +1,6 @@
 ## Installation
 ### Linux Requirements
-TacoZMQ comes bundled with all dependencies (64bit version only) it needs to run, but if you want or need to do things manually here are the dependencies:
+
 * [Python 2.7](http://www.python.org/) or greater.
 * [pyzmq 14.0.1](http://github.com/zeromq/pyzmq) or greater. Must have auth module.
 * [libsodium 0.4.5](http://github.com/jedisct1/libsodium) or greater.
