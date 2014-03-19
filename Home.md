@@ -9,6 +9,8 @@
 * A good build enviroment, so you'll need your distro's equivalent of the following packages
  * **build-essential**
  * **python-dev**
+* If you have an outdated version of cython, you'll also need the following packages
+ * **pip**
 
 ## Install Procedure 
 You can follow the commands below to get TacoZMQ and all associated dependencies installed and running. This assumes you want TacoZMQ installed in your home directory, you can change the paths around if you want, or move it at the end of this process.
