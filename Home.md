@@ -23,7 +23,7 @@ You can follow the commands below to get TacoZMQ and all associated dependencies
     git clone https://github.com/zeromq/pyzmq.git ~/pyzmq-src
     cd ~/pyzmq-src
     python setup.py build --zmq=bundled
-    cp -r ~/pyzmq/build/lib.linux-`uname -m`-2.7/zmq ~/tacozmq/zmq
+    cp -r ~/pyzmq-src/build/lib.linux-`uname -m`-2.7/zmq ~/tacozmq/zmq
     rm -rf ~/pyzmq-src #optional if you want to clean up this directory
     cd ~/tacozmq
     python tacozmq.py
