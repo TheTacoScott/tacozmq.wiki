@@ -8,8 +8,9 @@ TacoZMQ comes bundled with all dependencies (64bit version only) it needs to run
  * Must be compiled with libsodium support for curve support.
 
 ## Simple Install Procedure 
-Now that TacoZMQ comes bundled with pyzmq and all dependencies, you can follow the commands below to get TacoZMQ installed and running. Make yourself a working directory, move into that directory and execute the commands below to clone the newest release and start it up.
-
+You can follow the commands below to get TacoZMQ and all associated dependencies installed and running. Make yourself a working directory, move into that directory and execute the commands below to clone the newest release and start it up.
+    mkdir ~/workingdir
+    cd ~/workingdir
     git clone https://github.com/zeromq/pyzmq.git ./pyzmq
     git clone https://github.com/withorwithoutgod/taconet.git ./tacozmq
     cd ./pyzmq
