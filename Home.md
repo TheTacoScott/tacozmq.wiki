@@ -18,6 +18,10 @@ You can follow the commands below to get TacoZMQ and all associated dependencies
     rm -rf ~/pyzmq-src #optional if you want to clean up this directory
     cd ~/tacozmq
     python tacozmq.py
+If you get an error about your version of cython being out of date, you may need to install/update your verison of cython and your python development files. You can replace apt-get with your distro specific package manager.
+
+    sudo apt-get install python-dev 
+    sudo pip install --upgrade cython 
 
 ## Running TacoZMQ 
 
