@@ -14,7 +14,7 @@
 
 Below is a command that will get all the dependicies you need on debian
 
-    sudo apt-get build-essential python-dev python-pip
+    sudo apt-get build-essential python-dev python-pip git
 
 ## Install Procedure 
 You can follow the commands below to get TacoZMQ and all associated dependencies installed and running. This assumes you want TacoZMQ installed in your home directory, you can change the paths around if you want, or move it at the end of this process.
