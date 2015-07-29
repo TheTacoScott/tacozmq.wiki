@@ -19,7 +19,7 @@ Below is a command that will get all the dependicies you need on debian, replace
 ## Install Procedure 
 You can follow the commands below to get TacoZMQ and all associated dependencies installed and running. This assumes you want TacoZMQ installed in your home directory, you can change the paths around if you want, or move it at the end of this process.
 
-    git clone https://github.com/withorwithoutgod/tacozmq.git ~/tacozmq
+    git clone https://github.com/thetacoscott/tacozmq.git ~/tacozmq
     git clone https://github.com/zeromq/pyzmq.git ~/pyzmq-src
     cd ~/pyzmq-src
     python setup.py build --zmq=bundled
